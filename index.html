@@ -1,248 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOVNOS | Dados, Automação e Soluções Digitais</title>
-  <meta name="description" content="Dashboards, automação e soluções digitais para empresas que desejam crescer com mais controle, eficiência e produtividade.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVNOS | Dados, Automação e Soluções Digitais</title>
+<meta name="description" content="Dashboards, automação e soluções digitais para empresas que desejam crescer com mais controle, eficiência e produtividade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="header">
-    <div class="container">
-      <a href="#inicio" class="logo" aria-label="NOVNOS">
-        <svg viewBox="0 0 28 32" fill="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="arco" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#1e3a9a"/>
-              <stop offset="1" stop-color="#d6e6ff"/>
-            </linearGradient>
-          </defs>
-          <path d="M3 30V13C3 7 7 3 14 3s11 4 11 10v17" stroke="url(#arco)" stroke-width="3" stroke-linecap="round"/>
-        </svg>
-        novnos
-      </a>
+<header class="header">
+  <div class="container">
+    <a href="#inicio" class="logo" aria-label="novnos">
+      <svg viewBox="0 0 28 32" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1e3a9a"/>
+            <stop offset="1" stop-color="#9db8ee"/>
+          </linearGradient>
+        </defs>
+        <path d="M3 30V13C3 7 7 3 14 3s11 4 11 10v17" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">novnos</span>
+    </a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre nós</a>
+    </nav>
+    <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Orçamento gratuito</a>
+  </div>
+</header>
 
-      <nav class="nav" aria-label="Menu principal">
-        <ul>
-          <li><a href="#solucoes">Soluções</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#sobre">Sobre Nós</a></li>
-        </ul>
-      </nav>
-
-      <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Orçamento Gratuito</a>
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-copy">
+      <h1>Tecnologia para organizar, automatizar e evoluir seu negócio.</h1>
+      <div>
+        <p>Transformamos dados em informações estratégicas, processos em automações inteligentes e ideias em soluções digitais que ajudam empresas a crescer com mais eficiência, controle e produtividade.</p>
+        <div class="actions">
+          <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Solicitar orçamento</a>
+          <a href="#projetos" class="link">Conhecer projetos <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main>
-
-    <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div>
-          <h1>Tecnologia para organizar, automatizar e evoluir seu negócio!</h1>
-          <p>Transformamos dados em informações estratégicas, processos em automações inteligentes e ideias em soluções digitais que ajudam empresas a crescer com mais eficiência, controle e produtividade.</p>
-          <div class="hero-actions">
-            <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Solicitar orçamento</a>
-            <a href="#projetos" class="btn btn-secondary">Conhecer projetos</a>
-          </div>
-        </div>
-        <img src="img/logo-novnos.png.png" alt="Logo NOVNOS" class="hero-logo">
-      </div>
-    </section>
-
-    <section class="solucoes" id="solucoes">
-      <div class="container">
-        <h2 class="section-title">O que podemos fazer pelo seu negócio</h2>
-        <p class="section-subtitle">Da análise de dados ao desenvolvimento de soluções digitais completas.</p>
-
-        <div class="grid-4">
-          <article class="card">
-            <div class="icon" aria-hidden="true">&#9638;</div>
-            <h3>Inteligência de Dados</h3>
-            <p>Transforme informações em decisões estratégicas através de dashboards, indicadores e análises de desempenho..</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">&#9998;</div>
-            <h3>Soluções Web</h3>
-            <p>Sites, catálogos digitais e interfaces pensadas para aumentar sua presença e suas vendas.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">&#9881;</div>
-            <h3>Desenvolvimento de Sistemas</h3>
-            <p>Sistemas, relatórios gerenciais e ferramentas sob medida para apoiar a gestão do seu negócio.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">&#8635;</div>
-            <h3>Automação Inteligente</h3>
-            <p>Sistemas de agendamento automatizados, portais de atendimento, aplicações de gestão e protótipos e produtos digitais..</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projetos">
-      <div class="container">
-        <h2 class="section-title">Encontre a solução para o seu próximo passo</h2>
-        <p class="section-subtitle">Conheça 9 projetos do nosso portfólio e converse sobre a sua necessidade.</p>
-
-        <div class="grid-3">
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/dashboard-vendas.png" alt="Dashboard de Vendas" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Comercial</span>
-              <h3>Dashboard de Vendas</h3>
-              <p>Acompanhe faturamento, metas e desempenho comercial em tempo real através de indicadores estratégicos e análises detalhadas.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/dashboard-logistico.png" alt="Dashboard Logístico" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Operações</span>
-              <h3>Dashboard Logístico</h3>
-              <p>Monitore entregas, custos e eficiência operacional com indicadores que facilitam a tomada de decisão logística.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/dashboard-rh.png" alt="Dashboard RH" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Pessoas</span>
-              <h3>Dashboard RH</h3>
-              <p>Visualize indicadores de pessoas, desempenho e estrutura organizacional em uma única plataforma.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/planilha-fluxo-de-caixa.png" alt="Planilha Fluxo de Caixa" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Operações</span>
-              <h3>Planilha Fluxo de Caixa</h3>
-              <p>Controle receitas, despesas e saldo financeiro com uma visão clara da saúde financeira da empresa.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/dashboard-financeiro.png" alt="Dashboard Financeiro" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Gerencial</span>
-              <h3>Dashboard Financeiro</h3>
-              <p>FFerramenta para acompanhamento financeiro, indicadores gerenciais e análise de resultados empresariais.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/contas-a-pagar-e-receber.png" alt="Planilha Contas a Pagar e Receber" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Comercial</span>
-              <h3>Contas a Pagar e Receber</h3>
-              <p>Organize pagamentos, recebimentos e vencimentos para manter o fluxo financeiro sob controle.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/catalogo-digital.png" alt="Catálogo Digital" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Tecnologia</span>
-              <h3>Catálogo Digital</h3>
-              <p>Desenvolvimento de catálogos digitais modernos com foco em experiência visual, organização de produtos e conversão de clientes.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/sites-online.png" alt="Sites Online" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Tecnologia</span>
-              <h3>Sites Online</h3>
-              <p>Desenvolvimento de sites, catálogos digitais e aplicações web com foco em experiência do usuário, performance e escalabilidade.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image"><img src="img/automacao-inteligente.png" alt="Automação Inteligente" loading="lazy"></div>
-            <div class="project-body">
-              <span class="project-category">Produtividade</span>
-              <h3>Automação Inteligente</h3>
-              <p>Automatização de processos empresariais utilizando Power Automate e integrações digitais para reduzir tarefas repetitivas e aumentar a produtividade.</p>
-              <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Tenho interesse neste projeto</a>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="experiencia" id="sobre">
-      <div class="container">
-        <div class="experiencia-box">
-          <div class="experiencia-number">5+<small>anos de experiência</small></div>
-          <div>
-            <h2 class="section-title">Tecnologia com experiência de mercado</h2>
-            <p>Mais de 5 anos desenvolvendo dashboards, automações e soluções digitais para diferentes áreas de negócio, transformando dados em informações estratégicas e processos em resultados reais.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="servicos">
-      <div class="container">
-        <h2 class="section-title">Um projeto completo ou apoio especializado?</h2>
-        <p class="section-subtitle">Escolha como podemos ajudar você.</p>
-
-        <div class="grid-3">
-          <article class="card servico-card">
-            <h3>Capacitação</h3>
-            <p>Treinamentos personalizados para equipes e empresas em ferramentas, processos e soluções digitais.</p>
-          </article>
-          <article class="card servico-card">
-            <h3>Desenvolvimento</h3>
-            <p>Elaboração de sites para impulsionar vendas, e controle de dados para suportar negócios (design ou projeto completo)</p>
-          </article>
-          <article class="card servico-card">
-            <h3>Consultoria Estratégica</h3>
-            <p>Apoio especializado para implementação de soluções, análise de processos e evolução digital do negócio.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container">
-        <div class="cta-box">
-          <h2 class="section-title">Não encontrou o que procura?</h2>
-          <p>Fale conosco e descubra como podemos criar uma solução personalizada para o seu negócio.</p>
-          <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Entrar em contato</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>NOVNOS | Dados, Automação e Soluções Digitais</p>
-      <ul>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#solucoes">Soluções</a></li>
-        <li><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer">@somosnovnos</a></li>
-      </ul>
+<section class="soft" id="solucoes">
+  <div class="container">
+    <p class="eye">O que fazemos</p>
+    <h2>O que podemos fazer pelo seu negócio</h2>
+    <p class="sub">Da análise de dados ao desenvolvimento de soluções digitais completas.</p>
+    <div class="cols c4">
+      <article class="col"><span>01</span><h3>Inteligência de Dados</h3><p>Transforme informações em decisões estratégicas através de dashboards, indicadores e análises de desempenho.</p></article>
+      <article class="col"><span>02</span><h3>Soluções Web</h3><p>Sites, catálogos digitais e interfaces pensadas para aumentar sua presença e suas vendas.</p></article>
+      <article class="col"><span>03</span><h3>Desenvolvimento de Sistemas</h3><p>Sistemas, relatórios gerenciais e ferramentas sob medida para apoiar a gestão do seu negócio.</p></article>
+      <article class="col"><span>04</span><h3>Automação Inteligente</h3><p>Agendamentos automatizados, portais de atendimento, aplicações de gestão, protótipos e produtos digitais.</p></article>
     </div>
-  </footer>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="container">
+    <p class="eye">Portfólio</p>
+    <h2>Encontre a solução para o seu próximo passo</h2>
+    <p class="sub">Conheça 9 projetos do nosso portfólio e converse sobre a sua necessidade.</p>
+    <div class="cols c3">
+
+      <article class="pj"><img src="img/dashboard-vendas.png" alt="Dashboard de Vendas" loading="lazy"><div><span>Comercial</span><h3>Dashboard de Vendas</h3><p>Acompanhe faturamento, metas e desempenho comercial em tempo real através de indicadores estratégicos e análises detalhadas.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/dashboard-logistico.png" alt="Dashboard Logístico" loading="lazy"><div><span>Operações</span><h3>Dashboard Logístico</h3><p>Monitore entregas, custos e eficiência operacional com indicadores que facilitam a tomada de decisão logística.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/dashboard-rh.png" alt="Dashboard RH" loading="lazy"><div><span>Pessoas</span><h3>Dashboard RH</h3><p>Visualize indicadores de pessoas, desempenho e estrutura organizacional em uma única plataforma.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/planilha-fluxo-de-caixa.png" alt="Planilha Fluxo de Caixa" loading="lazy"><div><span>Operações</span><h3>Planilha Fluxo de Caixa</h3><p>Controle receitas, despesas e saldo financeiro com uma visão clara da saúde financeira da empresa.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/dashboard-financeiro.png" alt="Dashboard Financeiro" loading="lazy"><div><span>Gerencial</span><h3>Dashboard Financeiro</h3><p>Ferramenta para acompanhamento financeiro, indicadores gerenciais e análise de resultados empresariais.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/contas-a-pagar-e-receber.png" alt="Planilha Contas a Pagar e Receber" loading="lazy"><div><span>Comercial</span><h3>Contas a Pagar e Receber</h3><p>Organize pagamentos, recebimentos e vencimentos para manter o fluxo financeiro sob controle.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/catalogo-digital.png" alt="Catálogo Digital" loading="lazy"><div><span>Tecnologia</span><h3>Catálogo Digital</h3><p>Catálogos digitais modernos com foco em experiência visual, organização de produtos e conversão de clientes.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/sites-online.png" alt="Sites Online" loading="lazy"><div><span>Tecnologia</span><h3>Sites Online</h3><p>Sites, catálogos digitais e aplicações web com foco em experiência do usuário, performance e escalabilidade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+      <article class="pj"><img src="img/automacao-inteligente.png" alt="Automação Inteligente" loading="lazy"><div><span>Produtividade</span><h3>Automação Inteligente</h3><p>Automatização de processos com Power Automate e integrações digitais para reduzir tarefas repetitivas e aumentar a produtividade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="sobre">
+  <div class="container big">
+    <div class="num">5+</div>
+    <h2>Tecnologia com experiência de mercado</h2>
+    <p class="sub">Mais de 5 anos desenvolvendo soluções digitais para diferentes áreas de negócio, transformando dados em informações estratégicas e processos em resultados reais.</p>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="container">
+    <p class="eye">Como trabalhamos</p>
+    <h2>Um projeto completo ou apoio especializado?</h2>
+    <p class="sub">Escolha como podemos ajudar você.</p>
+    <div class="cols c3">
+      <article class="col"><span>01</span><h3>Capacitação</h3><p>Treinamentos personalizados para equipes e empresas em ferramentas, processos e soluções digitais.</p></article>
+      <article class="col"><span>02</span><h3>Desenvolvimento</h3><p>Sites para impulsionar vendas e controle de dados para suportar negócios, do design ao projeto completo.</p></article>
+      <article class="col"><span>03</span><h3>Consultoria Estratégica</h3><p>Apoio especializado para implementação de soluções, análise de processos e evolução digital do negócio.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pad0">
+  <div class="container">
+    <div class="cta">
+      <h2>Não encontrou o que procura?</h2>
+      <p>Fale conosco e descubra como podemos criar uma solução personalizada para o seu negócio.</p>
+      <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Entrar em contato</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="fgrid">
+      <div><a href="#inicio" class="logo" aria-label="novnos">novnos</a><p>Dados, automação e soluções digitais para empresas que querem crescer com mais controle.</p></div>
+      <div><h4>Explorar</h4><a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre nós</a></div>
+      <div><h4>Serviços</h4><a href="#servicos">Capacitação</a><a href="#servicos">Desenvolvimento</a><a href="#servicos">Consultoria</a></div>
+      <div><h4>Contato</h4><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer">@somosnovnos</a><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer">Orçamento gratuito</a></div>
+    </div>
+    <div class="fbase"><span>© 2026 novnos. Todos os direitos reservados.</span><span>Soluções que geram valor.</span></div>
+  </div>
+</footer>
 
 </body>
 </html>
