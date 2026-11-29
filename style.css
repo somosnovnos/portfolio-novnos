@@ -62,14 +62,29 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
 .pj{
   display:flex;
   flex-direction:column;
+  border:1px solid rgba(43, 79, 197, 0.18); /* Borda azul suave no card inteiro */
   border-radius:16px;
-  transition:transform .2s ease,border-color .2s ease,background-color .2s ease,color .2s ease,border-radius .2s ease;
+  overflow:hidden; /* Corta cantos retos da imagem e mantém tudo unido ao raio do card */
+  transition:transform .2s ease,border-color .2s ease,background-color .2s ease,color .2s ease;
 }
 
+/* Imagem no topo acompanhando a largura e os cantos do card */
+.pj > img,
+.pj img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:cover;
+  border-top-left-radius:6px;
+  border-top-right-radius:6px;
+}
+
+/* Área de conteúdo (categoria, título, descrição e botão) */
 .pj > div{
   display:flex;
   flex-direction:column;
   flex:1;
+  padding:10px;
 }
 
 .pj p{
@@ -77,22 +92,17 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
   margin-bottom:24px;
 }
 
+/* Estado ao passar o mouse no card inteiro */
 .pj:hover{
   transform:translateY(-2px);
-  border-color:#b0b3bb;
-  border-radius:16px;
-  background-color:#0f172a; /* Fundo escuro ao passar o mouse */
-  color:#f8fafc;          /* Texto claro para manter o contraste */
+  border-color:rgba(157,184,238,.55);
+  background-color:#0f172a;
+  color:#f8fafc;
 }
 
 .pj:hover p{
-  color:#cbd5e1;          /* Parágrafo levemente mais suave que o título */
+  color:#cbd5e1;
 }
-
-.pj>div{
-  padding:20px;
-}
-
 .pj img{
   width:100%;
   aspect-ratio:16/9;
@@ -106,7 +116,6 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
   text-align: center;
   background-color: #dfe9f5; /* Azul bem clarinho e suave */
   padding: 60px 20px;        /* Dá "respiro" para o fundo aparecer bem */
-  border-radius: 16px;       /* Opcional: deixa os cantos levemente arredondados */
 }
 
 .big .sub {
