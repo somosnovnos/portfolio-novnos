@@ -3,14 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOVNOS | Dados, Automação e Soluções Digitais</title>
+<title>novnos | Soluções Digitais</title>
 <meta name="description" content="Dashboards, automação e soluções digitais para empresas que desejam crescer com mais controle, eficiência e produtividade.">
+<meta name="theme-color" content="#0b1630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="NOVNOS | Dados, Automação e Soluções Digitais">
+<meta property="og:description" content="Dashboards, automação e soluções digitais para empresas que desejam crescer com mais controle, eficiência e produtividade.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 32' fill='none'%3E%3Cpath d='M3 30V13C3 7 7 3 14 3s11 4 11 10v17' stroke='%230b1630' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
+
+<!-- Ícones (azul escuro, herdam a cor do texto) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.5 7.2L4 20l1.1-4.2A8 8 0 1121 12z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
 
 <header class="header">
   <div class="container">
@@ -26,23 +54,55 @@
       </svg>
       <span class="logo-text">novnos</span>
     </a>
-    <nav class="nav" aria-label="Menu principal">
-      <a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre nós</a>
+    <nav class="nav" id="menu" aria-label="Menu principal">
+      <a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre nós</a>
     </nav>
     <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Orçamento gratuito</a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
+<main id="conteudo">
+
 <section class="hero" id="inicio">
-  <div class="container">
-    <div class="hero-copy">
+  <div class="container hero-grid">
+    <div class="hero-copy rv">
       <h1>Tecnologia para organizar, automatizar e evoluir seu negócio.</h1>
-      <div>
-        <p>Transformamos dados em informações estratégicas, processos em automações inteligentes e ideias em soluções digitais que ajudam empresas a crescer com mais eficiência, controle e produtividade.</p>
-        <div class="actions">
-          <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Solicitar orçamento</a>
-          <a href="#projetos" class="link">Conhecer projetos <span aria-hidden="true">→</span></a>
-        </div>
+      <p class="lead">A novnos desenvolve soluções digitais para empresas que precisam organizar dados, automatizar processos e melhorar sua gestão.</p>
+     <div class="trust">
+ <span><svg class="ic"><use href="#i-award"/></svg>Formação Superior e especializações certificadas</span>
+ <span><svg class="ic"><use href="#i-pin"/></svg>Belo Jardim – PE, atendendo todo o Brasil</span>
+</div>
+    </div>
+
+    <!-- Painel interativo de exemplo (JavaScript) -->
+    <div class="dash rv" id="dash" role="group" aria-label="Exemplo ilustrativo de dashboard interativo">
+      <div class="dash-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><b>Painel de Vendas</b><em>Exemplo ilustrativo</em></div>
+      <div class="dash-filters">
+        <button class="dchip" type="button" data-r="all" aria-pressed="true">Todas as regiões</button>
+        <button class="dchip" type="button" data-r="ne" aria-pressed="false">Nordeste</button>
+        <button class="dchip" type="button" data-r="se" aria-pressed="false">Sudeste</button>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><small>Faturamento</small><strong data-kpi>R$ 720 mil</strong></div>
+        <div class="kpi"><small>Pedidos</small><strong data-kpi>1.241</strong></div>
+        <div class="kpi"><small>Ticket médio</small><strong data-kpi>R$ 580</strong></div>
+      </div>
+      <div class="chart-head"><span>Faturamento mensal</span><em data-delta>+12% vs. ano anterior</em></div>
+      <div class="chart" aria-hidden="true">
+        <svg viewBox="0 0 400 170" preserveAspectRatio="none">
+          <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1630" stop-opacity=".16"/><stop offset="1" stop-color="#0b1630" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="#edf0f6" stroke-width="1"><path vector-effect="non-scaling-stroke" d="M0 16H400M0 61H400M0 106H400M0 150H400"/></g>
+          <path class="l-area" fill="url(#ga)" d=""/>
+          <path class="l-line" fill="none" stroke="#0b1630" stroke-width="2.4" stroke-linecap="round" vector-effect="non-scaling-stroke" d=""/>
+        </svg>
+        <span class="hdot"></span><span class="tip"></span>
+      </div>
+      <div class="axis" aria-hidden="true"><span>Jan</span><span>Abr</span><span>Jul</span><span>Out</span><span>Dez</span></div>
+      <div class="cats">
+        <div class="cbar"><span>Serviços</span><span class="track"><i></i></span><b>48%</b></div>
+        <div class="cbar"><span>Produtos</span><span class="track"><i></i></span><b>34%</b></div>
+        <div class="cbar"><span>Assinaturas</span><span class="track"><i></i></span><b>18%</b></div>
       </div>
     </div>
   </div>
@@ -50,71 +110,131 @@
 
 <section class="soft" id="solucoes">
   <div class="container">
-    <h2>O que podemos fazer pelo seu negócio?</h2>
-    <p class="sub">Da análise de dados ao desenvolvimento de soluções digitais completas!</p>
-    <div class="cols c4">
-      <article class="col"><span>01</span><h3>Inteligência de Dados</h3><p>Transforme informações em decisões estratégicas através de dashboards, indicadores e análises de desempenho.</p></article>
-      <article class="col"><span>02</span><h3>Soluções Web</h3><p>Sites, catálogos digitais e interfaces pensadas para aumentar sua presença e suas vendas.</p></article>
-      <article class="col"><span>03</span><h3>Desenvolvimento de Sistemas</h3><p>Sistemas, relatórios gerenciais e ferramentas sob medida para apoiar a gestão do seu negócio.</p></article>
-      <article class="col"><span>04</span><h3>Automação Inteligente</h3><p>Agendamentos automatizados, portais de atendimento, aplicações de gestão, protótipos e produtos digitais.</p></article>
+    <h2 class="rv">O que podemos fazer pelo seu negócio? </h2>
+    <p class="sub rv">Desenvolvimento de soluções digitais completas!</p>
+    <div class="cols c4" data-stagger>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-chart"/></svg></span><h3>Inteligência de Dados</h3><p>Transformamos planilhas em dashboards que revelam oportunidades, gargalos e indicadores estratégicos.</p></article>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-web"/></svg></span><h3>Soluções Web</h3><p>Sites, catálogos digitais e interfaces modernas para impulsionar suas vendas, fortalecer a presença digital de empresas locais e aumentar sua visibilidade nos resultados do Google.</p></article>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-code"/></svg></span><h3>Desenvolvimento de Sistemas</h3><p>Sistemas, relatórios gerenciais e ferramentas sob medida para apoiar a gestão do seu negócio.</p></article>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-layers"/></svg></span><h3>Automação Inteligente</h3><p>Agendamentos automatizados, portais de atendimento, aplicações de gestão, protótipos e produtos digitais.</p></article>
     </div>
   </div>
 </section>
 
 <section id="projetos">
   <div class="container">
-    <h2>Encontre a solução para o seu próximo passo</h2>
-    <p class="sub">Conheça 9 projetos do nosso portfólio e converse sobre a sua necessidade.</p>
-    <div class="cols c3">
+    <h2 class="rv">Encontre a solução para o seu próximo passo</h2>
+    <p class="sub rv">Conheça 9 projetos do nosso portfólio e converse sobre a sua necessidade.</p>
 
-      <article class="pj"><img src="img/dashboard-vendas.png" alt="Dashboard de Vendas" loading="lazy"><div><span>Comercial</span><h3>Dashboard de Vendas</h3><p>Acompanhe faturamento, metas e desempenho comercial em tempo real através de indicadores estratégicos e análises detalhadas.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+    <div class="chips rv" role="group" aria-label="Filtrar projetos por tipo">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">Todos <small>9</small></button>
+      <button class="chip" type="button" data-f="dashboards" aria-pressed="false">Dashboards <small>4</small></button>
+      <button class="chip" type="button" data-f="planilhas" aria-pressed="false">Planilhas <small>2</small></button>
+      <button class="chip" type="button" data-f="web" aria-pressed="false">Web <small>2</small></button>
+      <button class="chip" type="button" data-f="automacao" aria-pressed="false">Automação <small>1</small></button>
+    </div>
+    <p class="sr" id="filtro-status" aria-live="polite"></p>
 
-      <article class="pj"><img src="img/dashboard-logistico.png" alt="Dashboard Logístico" loading="lazy"><div><span>Operações</span><h3>Dashboard Logístico</h3><p>Monitore entregas, custos e eficiência operacional com indicadores que facilitam a tomada de decisão logística.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+    <div class="cols c3 grid" data-stagger>
 
-      <article class="pj"><img src="img/dashboard-rh.png" alt="Dashboard RH" loading="lazy"><div><span>Pessoas</span><h3>Dashboard RH</h3><p>Visualize indicadores de pessoas, desempenho e estrutura organizacional em uma única plataforma.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="dashboards">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Dashboard de Vendas"><img src="img/dashboard-vendas.png" alt="Dashboard de Vendas" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Dashboard</span><h3>Dashboard de Vendas</h3><p>Acompanhe faturamento, metas e desempenho comercial em tempo real através de indicadores estratégicos e análises detalhadas.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/planilha-fluxo-de-caixa.png" alt="Planilha Fluxo de Caixa" loading="lazy"><div><span>Operações</span><h3>Planilha Fluxo de Caixa</h3><p>Controle receitas, despesas e saldo financeiro com uma visão clara da saúde financeira da empresa.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="dashboards">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Dashboard Logístico"><img src="img/dashboard-logistico.png" alt="Dashboard Logístico" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Dashboard</span><h3>Dashboard Logístico</h3><p>Monitore entregas, custos e eficiência operacional com indicadores que facilitam a tomada de decisão logística.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/dashboard-financeiro.png" alt="Dashboard Financeiro" loading="lazy"><div><span>Gerencial</span><h3>Dashboard Financeiro</h3><p>Ferramenta para acompanhamento financeiro, indicadores gerenciais e análise de resultados empresariais.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="dashboards">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Dashboard de RH"><img src="img/dashboard-rh.png" alt="Dashboard de RH" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Dashboard</span><h3>Dashboard de RH</h3><p>Visualize indicadores de pessoas, desempenho e estrutura organizacional em uma única plataforma.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/contas-a-pagar-e-receber.png" alt="Planilha Contas a Pagar e Receber" loading="lazy"><div><span>Comercial</span><h3>Contas a Pagar e Receber</h3><p>Organize pagamentos, recebimentos e vencimentos para manter o fluxo financeiro sob controle.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="planilhas">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Planilha Fluxo de Caixa"><img src="img/planilha-fluxo-de-caixa.png" alt="Planilha Fluxo de Caixa" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Planilha</span><h3>Planilha Fluxo de Caixa</h3><p>Controle receitas, despesas e saldo financeiro com uma visão clara da saúde financeira da empresa.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/catalogo-digital.png" alt="Catálogo Digital" loading="lazy"><div><span>Tecnologia</span><h3>Catálogo Digital</h3><p>Catálogos digitais modernos com foco em experiência visual, organização de produtos e conversão de clientes.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="dashboards">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Dashboard Financeiro"><img src="img/dashboard-financeiro.png" alt="Dashboard Financeiro" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Dashboard</span><h3>Dashboard Financeiro</h3><p>Ferramenta para acompanhamento financeiro, indicadores gerenciais e análise de resultados empresariais.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/sites-online.png" alt="Sites Online" loading="lazy"><div><span>Tecnologia</span><h3>Sites Online</h3><p>Sites, catálogos digitais e aplicações web com foco em experiência do usuário, performance e escalabilidade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="planilhas">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Planilha Contas a Pagar e Receber"><img src="img/contas-a-pagar-e-receber.png" alt="Planilha Contas a Pagar e Receber" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Planilha</span><h3>Contas a Pagar e Receber</h3><p>Organize pagamentos, recebimentos e vencimentos para manter o fluxo financeiro sob controle.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
-      <article class="pj"><img src="img/automacao-inteligente.png" alt="Automação Inteligente" loading="lazy"><div><span>Produtividade</span><h3>Automação Inteligente</h3><p>Automatização de processos com Power Automate e integrações digitais para reduzir tarefas repetitivas e aumentar a produtividade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div></article>
+      <article class="pj" data-cat="web">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Catálogo Digital"><img src="img/catalogo-digital.png" alt="Catálogo Digital" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Web</span><h3>Catálogo Digital</h3><p>Catálogos digitais modernos com foco em experiência visual, organização de produtos e conversão de clientes.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
+
+      <article class="pj" data-cat="web">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Sites Online"><img src="img/sites-online.png" alt="Sites Online" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Web</span><h3>Sites Online</h3><p>Sites, catálogos digitais e aplicações web com foco em experiência do usuário, performance e escalabilidade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
+
+      <article class="pj" data-cat="automacao">
+        <button class="shot" type="button" aria-label="Ampliar imagem: Automação Inteligente"><img src="img/automacao-inteligente.png" alt="Automação Inteligente" decoding="async"><span class="zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom"/></svg></span></button>
+        <div class="pj-body"><span class="tag">Automação</span><h3>Automação Inteligente</h3><p>Automatização de processos com Power Automate e integrações digitais para reduzir tarefas repetitivas e aumentar a produtividade.</p><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-soft">Tenho interesse neste projeto</a></div>
+      </article>
 
     </div>
   </div>
 </section>
 
-<section class="soft" id="sobre">
-  <div class="container big">
-    <div class="num">5+</div>
-    <h2>Tecnologia com experiência de mercado</h2>
-    <p class="sub">Mais de 5 anos desenvolvendo soluções digitais para diferentes áreas de negócio, transformando dados em informações estratégicas e processos em resultados reais.</p>
+<section class="soft" id="como-funciona">
+  <div class="container">
+    <h2 class="rv">Como funciona?</h2>
+    <p class="sub rv">Um caminho simples, desde o primeiro contato à entrega!</p>
+    <ol class="steps" data-stagger>
+      <li><span class="ico"><svg class="ic"><use href="#i-chat"/></svg></span><h3>Conversa</h3><p>Você conta o que precisa e entendemos a rotina e os desafios do seu negócio.</p></li>
+      <li><span class="ico"><svg class="ic"><use href="#i-doc"/></svg></span><h3>Proposta</h3><p>Definimos escopo, prazo e investimento de forma clara, sem surpresas.</p></li>
+      <li><span class="ico"><svg class="ic"><use href="#i-code"/></svg></span><h3>Desenvolvimento</h3><p>Construímos a solução e validamos com você ao longo do caminho.</p></li>
+      <li><span class="ico"><svg class="ic"><use href="#i-check"/></svg></span><h3>Entrega</h3><p>Você recebe tudo funcionando e com orientação para usar no dia a dia.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sky" id="sobre">
+  <div class="container about">
+    <div class="rv">
+      <h2>Tecnologia com experiência de mercado</h2>
+      <p class="sub">Mais de 5 anos desenvolvendo soluções digitais para diferentes áreas de negócio, transformando dados em informações estratégicas e processos em resultados reais.</p>
+      <div class="stats">
+        <div class="stat"><b data-count="5" data-suffix="+">5+</b><span>anos de experiência</span></div>
+        <div class="stat"><b data-count="9">9</b><span>projetos no portfólio</span></div>
+        <div class="stat"><b data-count="4">4</b><span>frentes de atuação</span></div>
+      </div>
+    </div>
+    <figure class="cert rv">
+      <img src="img/certificacao-hashtag.png" alt="Certificação: especialista em soluções digitais pela Hashtag Treinamentos e Hashtag Programação" width="390" height="201" decoding="async">
+      <figcaption><svg class="ic"><use href="#i-award"/></svg><span><strong>Formação certificada</strong>Formação superior, especializações certificadas e capacitação contínua nas áreas de análise de dados, automação de processos, Power BI, desenvolvimento de sistemas e soluções digitais. Certificações reconhecidas pelo mercado, incluindo formação especializada pela Hashtag Treinamentos e Hashtag Programação.</span></figcaption>
+    </figure>
   </div>
 </section>
 
 <section id="servicos">
   <div class="container">
-    <h2>Um projeto completo ou apoio especializado?</h2>
-    <p class="sub">Escolha como podemos ajudar você.</p>
-    <div class="cols c3">
-      <article class="col"><span>01</span><h3>Capacitação</h3><p>Treinamentos personalizados para equipes e empresas em ferramentas, processos e soluções digitais.</p></article>
-      <article class="col"><span>02</span><h3>Desenvolvimento</h3><p>Sites para impulsionar vendas e controle de dados para suportar negócios, do design ao projeto completo.</p></article>
-      <article class="col"><span>03</span><h3>Consultoria Estratégica</h3><p>Apoio especializado para implementação de soluções, análise de processos e evolução digital do negócio.</p></article>
+    <h2 class="rv">Um projeto completo ou apoio especializado?</h2>
+    <p class="sub rv">Escolha como podemos ajudar você.</p>
+    <div class="cols c3" data-stagger>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-cap"/></svg></span><h3>Capacitação</h3><p>Treinamentos personalizados para equipes e empresas em ferramentas, processos e soluções digitais.</p></article>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-layers"/></svg></span><h3>Desenvolvimento</h3><p>Sites para impulsionar vendas e controle de dados para suportar negócios, do design ao projeto completo.</p></article>
+      <article class="col"><span class="ico"><svg class="ic"><use href="#i-compass"/></svg></span><h3>Consultoria Estratégica</h3><p>Apoio especializado para implementação de soluções, análise de processos e evolução digital do negócio.</p></article>
     </div>
   </div>
 </section>
 
 <section class="pad0">
   <div class="container">
-    <div class="cta">
-      <h2>Não encontrou o que procura?</h2>
-      <p>Fale conosco e descubra como podemos criar uma solução personalizada para o seu negócio.</p>
-      <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Entrar em contato</a>
+    <div class="cta rv">
+      <h2>Novos como empresa. Experientes em tecnologia.</h2>
+      <p>Formação Superior e base acadêmica sólida. Tecnologias Modernas: Python, Power Plataform, Excel, n8n, Make, Supabase e desenvolvimento web. Agende um momento e conheça já as nossas soluções!</p>
+      <a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Agendar reunião</a>
     </div>
   </div>
 </section>
@@ -125,13 +245,30 @@
   <div class="container">
     <div class="fgrid">
       <div><a href="#inicio" class="logo" aria-label="novnos">novnos</a><p>Dados, automação e soluções digitais para empresas que querem crescer com mais controle.</p></div>
-      <div><h4>Explorar</h4><a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre nós</a></div>
+      <div><h4>Explorar</h4><a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre nós</a></div>
       <div><h4>Serviços</h4><a href="#servicos">Capacitação</a><a href="#servicos">Desenvolvimento</a><a href="#servicos">Consultoria</a></div>
-      <div><h4>Contato</h4><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer">@somosnovnos</a><a href="https://www.instagram.com/somosnovnos/?hl=pt-br" target="_blank" rel="noopener noreferrer">Orçamento gratuito</a></div>
-    </div>
-    <div class="fbase"><span>© 2026 novnos. Todos os direitos reservados.</span><span>Soluções que geram valor.</span></div>
-  </div>
+      <div>
+  <h4>Contato</h4><a href="https://www.instagram.com/somosnovnos/?hl=pt-br"
+     target="_blank"
+     rel="noopener noreferrer">@somosnovnos</a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=somosnovnos@gmail.com"target="_blank"rel="noopener noreferrer">somosnovnos@gmail.com</a>
+</div>
+</div>
+<div class="fbase">
+  <span>
+    © <span id="ano"></span> novnos. Todos os direitos reservados.
+  </span><span>Soluções que geram valor.</span>
+</div>
+</div>
 </footer>
+
+<!-- Visualização ampliada dos projetos -->
+<div class="lb" hidden role="dialog" aria-modal="true" aria-label="Visualização ampliada do projeto">
+  <button class="lb-btn lb-close" type="button" aria-label="Fechar">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Projeto anterior">‹</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="Próximo projeto">›</button>
+</div>
 
 </body>
 </html>
