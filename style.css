@@ -23,7 +23,7 @@ section{padding:112px 0}
 .ico{display:grid;place-items:center;width:48px;height:48px;margin-bottom:22px;border-radius:14px;border:1px solid rgba(11,22,48,.18);background:var(--tint);color:var(--ink);box-shadow:0 6px 18px -12px rgba(11,22,48,.22);transition:background-color .25s,color .25s,border-color .25s}
 .ico .ic{width:24px;height:24px}
 
-/* Tipografia (tamanho original da 1ª versão do dia) */
+/* Tipografia */
 h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin-bottom:14px}
 .sub{max-width:580px;color:var(--muted);font-size:1.05rem;margin-bottom:56px}
 
@@ -130,6 +130,7 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
   display:flex;
   align-items:center;
   gap:12px;
+  min-width:0;
   min-height:68px;
   padding:14px 18px;
   border-radius:16px;
@@ -142,6 +143,7 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
   transition:transform .2s,border-color .2s,box-shadow .2s;
   white-space:nowrap;
 }
+.node span:last-child{overflow:hidden;text-overflow:ellipsis}
 .node:hover,.node.is-active{
   transform:translateY(-2px);
   border-color:rgba(11,22,48,.45);
@@ -276,8 +278,10 @@ h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1;letter-spacing
   .hero.hero-banner{min-height:auto;display:block;padding:calc(var(--h) + 28px) 0 24px}
   .hero.hero-banner + section.soft{padding-top:40px}
   .hero-motion{padding:10px;border-radius:16px}
-  .motion-col{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .node{min-height:56px;padding:12px}
+  .hero-motion .motion-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .hero-motion .motion-col + .motion-col{margin-top:10px}
+  .hero-motion .node{min-width:0;min-height:56px;padding:10px 12px;font-size:.82rem;white-space:normal;line-height:1.15}
+  .hero-motion .node span:last-child{overflow:hidden;text-overflow:ellipsis}
   .c4,.c3,.fgrid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr;row-gap:32px}
   .steps::before{display:block;top:24px;bottom:24px;left:23px;right:auto;width:2px;height:auto}
